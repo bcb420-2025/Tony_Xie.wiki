@@ -24,11 +24,12 @@ Note that "5d33f23d09da" was the image ID of the new image I generated.
 
 ## Complete basic R task
 
-The random matrix of integers:
+* The random matrix of integers:
 
 <img width="391" alt="Screenshot 2025-01-11 at 12 31 28 AM" src="https://github.com/user-attachments/assets/f92f0549-a0b9-4eb9-927a-d942ba946ed3" />
 
-The fold change in data frame format:
+* The fold change in data frame format:
+
 <img width="342" alt="Screenshot 2025-01-11 at 12 28 36 AM" src="https://github.com/user-attachments/assets/ea516403-4b17-4173-8fc0-4e3386bbe74a" />
 
 
