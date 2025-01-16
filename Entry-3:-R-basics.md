@@ -174,4 +174,4 @@ sample(6:x)
 - extract a single column, it's a vector
 - extract one or more rows or more than 1 columnn and it's still a DF
 - remember, you can still subset by name and boolean
-- data frames honestly kind fo feel like matrices a little bit (you also use rbind and cbind)
+- data frames honestly kind of feel like matrices a little bit (you also use rbind and cbind)
