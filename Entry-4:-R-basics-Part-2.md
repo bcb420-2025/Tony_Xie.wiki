@@ -1,0 +1,90 @@
+# Finishing up Data frames
+
+### Just some more thoughts I forgot to record in the previous session:
+
+Task 17: Modifying the row name of a data frame is the same as changing the item within a vector (since rownames() is, in fact, a vector.) This means I can use subsetting principles to change certain rows as I wish. 
+
+# Lists
+
+Estimated time: 10 minutes
+
+Introduced to the strsplit() function. Note that strsplit takes in a string and a delimiter to "split by". If the delimiter is "", then the string is returned as a character vector. 
+
+Task 19:
+
+Note the use of lapply to apply a function to every element within a list. Call lapply in the form of:
+```
+lapply(x, fun)
+```
+where `x` is the list and `fun` is the function to apply. Note that lapply passes list elements into the first parameter in `fun`. So, each of my list's entries is a list, and I want to retrieve the `size` attribute from each of these sublists, I would use the following command:
+```
+lapply(x, function(x){ return(x$size) }
+```
+
+# Subsetting
+
+Note that the `order()` function only works on vectors. You can sort a data frame by row based on a particular column with the following:
+
+```
+df[order(df$column),]
+```
+
+Now here's an interesting example I wanted to note down from the `subsettingPractice.R` document in the R basics notes for this course. We were first given a dataframe of animals, in which one of the categories was "legs" and another as "type". 
+``` 
+dat$type <- dict[as.character(dat$legs)]
+```
+was used to generate animal types based on names (hence the character conversion).
+
+Remember how to call seq:
+```
+seq(1, 50, by = 2)
+```
+returns a vector of numbers from 1 to 49, with a spacing of 2. 
+
+For `sample()` replacement, by default, is off, so you could give a random order of rows if you wanted to, using this. Row names are by default labelled by numbers (but are type char), so you could rearrange them back into order after random displacement with the following:
+```
+df <- df[order(as.integer(rownames(df))),]
+```
+Although `df[c(1,1,1),]` stacks, `df[c(-1,-1,-1)] doesn't...
+
+Use the "apply" function to get something across a row or a column. To select for only rows that have a maximum value above 1 between columns 4 and 8, you could do:
+```
+dat[apply(dat[,4:8], 1, max) > 1, ] 
+```
+
+Be careful, you can either select for rows or columns using apply on data frames. Also, see `any` and `all` functions. `any` is the "or" operator, `all` is the "and" operator. To get rows where at least one value in columns 4, 5 and 6 is greater than 1.5, we could do:
+```
+dat[apply(dat[,4:6], 1, function(x){any(x > 1.5)})]
+```
+Note that we could also do:
+```
+dat[dat[,4] > 1.5 | dat[,5] > 1.5 | dat[,6] > 1.5,]
+```
+Some useful functions are grep and grepl:
+```
+grep("pattern", x) # indices
+grepl("pattern", x) # boolean vector return
+```
+Note that grepl is probably more useful than grep, since it can be combined with "|" and "&". To search beginnings, use "^". 
+
+Also, remember `strsplit()` and remember paste. To extract vowels (again, taken from subsettingPractice.R):
+```
+s <- "This is a random sentence"
+s_vector <- unlist(strsplit(s, ""))
+s_extracted <- s_vector[! s_vector %in% c("a", "e", "i", "o", "u")]
+paste(s_extracted, collapse = "")
+
+Interesting use case for name subsetting. First, get the column names of interest:
+```
+to_pick <- grepl("^A", colnames(dat))
+```
+Now, we select these columns for rows 1 to 5:
+```
+dat[1:5, to_pick]
+```
+`unique()` just returns unique elements. `duplicated()` returns an equal-sized boolean array.
+
+`which()` is used for conversion. 
+
+
+ 
