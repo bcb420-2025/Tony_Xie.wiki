@@ -73,6 +73,7 @@ s <- "This is a random sentence"
 s_vector <- unlist(strsplit(s, ""))
 s_extracted <- s_vector[! s_vector %in% c("a", "e", "i", "o", "u")]
 paste(s_extracted, collapse = "")
+```
 
 Interesting use case for name subsetting. First, get the column names of interest:
 ```
@@ -85,6 +86,38 @@ dat[1:5, to_pick]
 `unique()` just returns unique elements. `duplicated()` returns an equal-sized boolean array.
 
 `which()` is used for conversion. 
+
+# Control Structures
+
+These are useful for conditional expressions:
+- all - evaluates if everything in a vector is TRUE
+- any - if anything in a vector is TRUE
+- exists - if the object exists
+- is.character, is.factor, is.integer, is.null, is.na, is.nan, is.numeric, is.unsorted (interesting),is.vector
+
+Note the differences between "|" and "&", which can return vectors of length grater than one, and "||" or "&&", which can short circuit
+
+Always use vectorized operations if you can. If not possible, create the data structure of the necessary size before populating it. Do not dynamically do so. For example, do not do this:
+```
+N <- 100000
+x <- runif(N)
+y <- numeric()
+for (i in 1:N){
+    y[i] <- x[i]^2
+}
+```
+Instead, do:
+```
+N <- 100000
+x <- runif(N)
+y <- x^2
+```
+
+Note that seq_along takes a vector or list or collection as input, and just returns 1 to the length of the input. If the length of the input is 0, it actually returns an empty vector though, unlike 1:0. 
+
+Passing arguments to functions: parameter names can be the shortest string unique among the parameters...
+
+
 
 
  
