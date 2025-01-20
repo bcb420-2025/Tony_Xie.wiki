@@ -117,6 +117,22 @@ Note that seq_along takes a vector or list or collection as input, and just retu
 
 Passing arguments to functions: parameter names can be the shortest string unique among the parameters...
 
+You can define default parameters in relation to other parameters...
+
+for instance, the "by" parameter in seq is by default defined as `(to - from)/(length.out - 1)`
+
+There are two ways you can safeguard against functions missing parameters:
+- introduce a default value
+- use the missing() function to detect if a parameter is missing, and give the parameter a default value if true
+
+It actually makes more sense to use the second option when you want to define a default dependent on the other parameters (i.e. what `seq` should've done). 
+
+If the function is purely written in base R code, simply typing the function name will print all the code out. 
+
+If you get something along the lines of "UseMethod", then, the function is a method in the R S3 OOP system. Then, use `methods(seq)`, and the classes that the method is available for will show up after the dot. You can type in getAnywhere(seq.default) to get the location of the function, or just seq.default to print it out. 
+
+If you get .Call(C_) -> then it's a primitive compiled in C. And so you'll have to do a google search to see. 
+
 
 
 
