@@ -42,3 +42,29 @@ Also, you can use densCols() to create density-dependent colour plots (that look
 Remember that the `all` and `any` functions take boolean vectors as input. Also, treat matrices almost just like data frames. 
 
 `t()` is for transposing a matrix. 
+
+## Important notes on regex
+
+- `^` for at the front
+- `$` for at the end (so use both to define an exact match)
+- `?` for 0 or 1
+- `+` for one or more
+- `*` for zero or more
+
+`(..)+` matches to "..", "....", but not "..."
+
+Nature of the characters
+- `[abc]` choose one of them
+- `[a-z]` any character within a to z
+- `\\d` digit
+- `\\w` "word" character
+
+^ inside the start bracket means "not" !!!
+
+The way that gsub works in relation to the `*`, `+` and `?` operators is a little strange: it takes the maximum.
+
+By convention, for log, use log2.
+
+There are multiple ways to add columns to data frames -> the best is probably using $, but you can also use cbind. 
+
+Use which() and length combined to quantify the number of true results (be careful)
