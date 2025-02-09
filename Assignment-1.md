@@ -1,10 +1,20 @@
-I first thought of using this Alzheimer's dataset: [GSE266358](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE266358)
+# Searching for a Dataset
 
-Unfortunately, after extracting the contents of the TAR file offered on GEO, each sample's counts was contained in a different file, with naming that was slightly confusing. 
+I wanted to analyze a dataset related to Alzheimer's disease, and opted to search through NCBI's GEO database using the filters "Expression profiling by high throughput sequencing" and "Homo sapiens", for study type and organism, respectively. 
 
-Instead, I opted to use this dataset: [GSE211993](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211993)
+At first glance, I thought this dataset was interesting: [GSE211993](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211993)
 
-Once I reached the gene mapping stage, though, I realized that many of the rows' identifiers began with "CAT" rather than "ENS". I did not find any gene naming systems that began with "CAT", and opted to choose a different dataset instead. 
+It investigated transcriptomic profiles of glutamatergic cortical neurons carrying mutations in PSEN1, a gene heavily implicated in late-stage Alzheimer's. However, after downloading the data (using GEOQuery and the methods outlined in my Assignment 1 report), I realized that many of the row identifiers began with "CAT", instead of the "ENS" characteristic of ensembl gene ids. I couldn't find any gene naming systems that began with "CAT", and opted for a different dataset instead. 
+
+As a second option, I tried this dataset: [GSE280268](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE280268)
+
+This dataset contained transcriptomic signatures for various brain tissue across patients with Alzheimer's disease and dementia with Lewy bodies. Reading through the paper, it was mildly unclear what kind of data the supplementary file produced. The "gsm" descriptions suggested that the files contained RSEM data (which should have been good enough for the assignment), so I opted to download the dataset and go through the next stages of analysis. 
+
+
+
+
+
+
 
 # Now we get rid of low counts
 - filter out if not expressed in all samples for any conditions (so just one being low is enough to remove)
