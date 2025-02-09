@@ -30,10 +30,19 @@ GSM8593708 BRAIN,HealthyControl,HI,3,biol rep 2  Hippocampus   No dementia
 
 I then filtered for genes with over 1 CPM in all samples, and generated a boxplot of the filtered data prior to normalization:
 
-![boxplot1_GSE280268](https://github.com/user-attachments/assets/66acefc2-148d-4b61-a416-563b3b7464af)
+![boxplot 1 revised - GSE280268](https://github.com/user-attachments/assets/c5f47f90-fef2-43c1-b288-5546bb1be14d)
+
+But found it a little strange that the mean counts for each sample were roughly the same. Maybe the data was already normalized? Here's the data after normalization using TMM via the edgeR package:
+
+![boxplot2 - GSE280268](https://github.com/user-attachments/assets/1167d017-c1d5-4319-95aa-178e5e5592ce)
+
+Normalization didn't seem to change any of the distributions relative to each other, suggesting that the data provided in the supplementary files were already normalized. 
+
+
 
 # Now we get rid of low counts
 - filter out if not expressed in all samples for any conditions (so just one being low is enough to remove)
 - remember, do it by counts per million (based on library size, I guess reads?)
  
+
 
