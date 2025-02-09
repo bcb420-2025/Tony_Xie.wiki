@@ -10,11 +10,27 @@ As a second option, I tried this dataset: [GSE280268](https://www.ncbi.nlm.nih.g
 
 This dataset contained transcriptomic signatures for various brain tissue across patients with Alzheimer's disease and dementia with Lewy bodies. Reading through the paper, it was mildly unclear what kind of data the supplementary file produced. The "gsm" descriptions suggested that the files contained RSEM data (which should have been good enough for the assignment), so I opted to download the dataset and go through the next stages of analysis. 
 
+I focused on a subset of the supplemental files that contained hippocampus data in Alzheimer's patients and healthy controls. There were five replicates for each condition. I generated this table containing information about the samples:
 
+```
+       tag                               header brain_region disease_state
+GSM8593623                        BRAIN,AD,HI,1  Hippocampus            AD
+GSM8593628                        BRAIN,AD,HI,2  Hippocampus            AD
+GSM8593633                        BRAIN,AD,HI,3  Hippocampus            AD
+GSM8593638                        BRAIN,AD,HI,4  Hippocampus            AD
+GSM8593643                        BRAIN,AD,HI,5  Hippocampus            AD
+GSM8593648                        BRAIN,AD,HI,6  Hippocampus            AD
+GSM8593683 BRAIN,HealthyControl,HI,1,biol rep 1  Hippocampus   No dementia
+GSM8593688 BRAIN,HealthyControl,HI,2,biol rep 1  Hippocampus   No dementia
+GSM8593693 BRAIN,HealthyControl,HI,3,biol rep 1  Hippocampus   No dementia
+GSM8593698 BRAIN,HealthyControl,HI,1,biol rep 2  Hippocampus   No dementia
+GSM8593703 BRAIN,HealthyControl,HI,2,biol rep 2  Hippocampus   No dementia
+GSM8593708 BRAIN,HealthyControl,HI,3,biol rep 2  Hippocampus   No dementia
+```
 
+I then filtered for genes with over 1 CPM in all samples, and generated a boxplot of the filtered data prior to normalization:
 
-
-
+![boxplot1_GSE280268](https://github.com/user-attachments/assets/66acefc2-148d-4b61-a416-563b3b7464af)
 
 # Now we get rid of low counts
 - filter out if not expressed in all samples for any conditions (so just one being low is enough to remove)
