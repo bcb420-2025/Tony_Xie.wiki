@@ -10,6 +10,8 @@ As a second option, I tried this dataset: [GSE280268](https://www.ncbi.nlm.nih.g
 
 This dataset contained transcriptomic signatures for various brain tissue across patients with Alzheimer's disease and dementia with Lewy bodies. Reading through the paper, it was mildly unclear what kind of data the supplementary file produced. The "gsm" descriptions suggested that the files contained RSEM data (which should have been good enough for the assignment), so I opted to download the dataset and go through the next stages of analysis. 
 
+## Analysis of GSE280268
+
 I focused on a subset of the supplemental files that contained hippocampus data in Alzheimer's patients and healthy controls. There were five replicates for each condition. I generated this table containing information about the samples:
 
 ```
@@ -38,11 +40,22 @@ But found it a little strange that the mean counts for each sample were roughly 
 
 Normalization didn't seem to change any of the distributions relative to each other, suggesting that the data provided in the supplementary files were already normalized. 
 
+The MDS plot somewhat clustered the samples based on condition: 
 
+![mdsplot_GSE280268](https://github.com/user-attachments/assets/26e2ab67-e914-4cda-a9d5-125c65ef39b2)
+
+But the biological coefficient of variation across average counts was a horizontal line; all the values were at approximately 0.01:
+
+![bcvplot_GSE280268](https://github.com/user-attachments/assets/a404aaa8-5542-4ba2-ac23-515f5e1f9843)
+
+All of this suggested that the supplemental data was already processed, steps that the authors did not clearly annotate in their paper. Thus, I opted to select a different dataset.
+
+## 
 
 # Now we get rid of low counts
 - filter out if not expressed in all samples for any conditions (so just one being low is enough to remove)
 - remember, do it by counts per million (based on library size, I guess reads?)
  
+
 
 
