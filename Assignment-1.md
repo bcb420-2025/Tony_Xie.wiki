@@ -48,13 +48,18 @@ But the biological coefficient of variation across average counts was a horizont
 
 ![bcvplot_GSE280268](https://github.com/user-attachments/assets/a404aaa8-5542-4ba2-ac23-515f5e1f9843)
 
-All of this suggested that the supplemental data was already processed, steps that the authors did not clearly annotate in their paper. Thus, I opted to select a different dataset.
+All of this suggested that the supplemental data was already processed with steps that the authors did not clearly annotate in their paper. Thus, I opted to select a different dataset.
 
-## 
+# Final Dataset
 
-# Now we get rid of low counts
-- filter out if not expressed in all samples for any conditions (so just one being low is enough to remove)
-- remember, do it by counts per million (based on library size, I guess reads?)
+I ended up selecting this dataset: [GSE266358](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE266358). The dataset is still focused on Alzheimer's. In particular, it examines a specific PSEN1 mutation in brain organoids in relation to their isogenic controls, among a host of other conditions (addition of congenic microglia, BACE-1 inhibition. iPSC usage).
+
+There was one minor mishap, being that the supplemental file provided was a .TAR file. Extracting it revealed 32 .txt files, each corresponding to a different sample. I spent some time developing a workflow organizing all of this data into a single data frame for further analysis. Prior to filtering, the data looked like this: 
+ 
+![density1_GSE266358](https://github.com/user-attachments/assets/84d0d3f4-7683-47ee-ad73-75836fa6409e)
+
+It didn't quite look like the normal distribution I expected (given that log was applied to the data). There two bumps, suggesting a large number of lowly expressed genes. 
+
  
 
 
