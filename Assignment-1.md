@@ -52,7 +52,7 @@ All of this suggested that the supplemental data was already processed with step
 
 # Final Dataset
 
-I ended up selecting this dataset: [GSE266358](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE266358). The dataset is still focused on Alzheimer's. In particular, it examines a specific PSEN1 mutation in brain organoids in relation to their isogenic controls, among a host of other conditions (addition of congenic microglia, BACE-1 inhibition. iPSC usage).
+I ended up selecting this dataset: [GSE266358](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE266358). The dataset is still focused on Alzheimer's. In particular, it examines a specific PSEN1 mutation in brain organoids in relation to their isogenic controls, among a host of other conditions (addition of congenic microglia, BACE-1 inhibition. iPSC usage). I want to focus exclusively on the impact of genotype (PSEN1 Delta-E9 mutation vs isogenic control) on the transcriptional signatures of untreated brain organoids.
 
 There was one minor mishap, being that the supplemental file provided was a .TAR file. Extracting it revealed 32 .txt files, each corresponding to a different sample. I spent some time developing a workflow organizing all of this data into a single data frame for further analysis. Prior to filtering, the data looked like this: 
  
@@ -72,6 +72,10 @@ After normalization using TMM (same method as outlined before), the density plot
 
 There isn't very much a change in comparison to the pre-normalization density plot. I suppose there may be little technical variation. 
 
+Generating the MDS plot, I obtain:
+![mds_GSE266358](https://github.com/user-attachments/assets/88e56d11-4f96-4487-8e1b-3bf7a36ad205)
+
+Luckily, each condition clusters together, and is extremely distinct from the other conditions. I suppose this is a good omen for the differential gene expression analysis down the line. 
 
  
 
