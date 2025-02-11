@@ -60,7 +60,13 @@ There was one minor mishap, being that the supplemental file provided was a .TAR
 
 It didn't quite look like the normal distribution I expected (given that log was applied to the data). There two bumps, suggesting a large number of lowly expressed genes. 
 
-I tried the filter that authors in the initial paper had used, but some of the bump still remained. Instead, I filtered the data using a more stringent cutoff of 1 cpm for at least 4 samples (given that there were 4 samples per condition, this roughly followed edgeR's guidelines). 
+I tried the filter that authors in the initial paper had used, but some of the second bump still remained. Instead, I filtered the data using a more stringent cutoff of 1 cpm for at least 4 samples (given that there were 4 samples per condition, this roughly followed edgeR's guidelines). Using this more stringent filter, the data looked like this: 
+
+![density2_GSE266358](https://github.com/user-attachments/assets/e62d08c8-fbd5-421d-92e7-918e89947c95)
+
+Which seemed much more acceptable. 
+
+
 
  
 
