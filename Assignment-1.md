@@ -66,6 +66,11 @@ I tried the filter that authors in the initial paper had used, but some of the s
 
 Which seemed much more acceptable. 
 
+After normalization using TMM (same method as outlined before), the density plot looked like this:
+
+![density3_GSE266358](https://github.com/user-attachments/assets/89791c9b-2d82-4c12-bd63-0befd7e4736c)
+
+There isn't very much a change in comparison to the pre-normalization density plot. I suppose there may be little technical variation. 
 
 
  
