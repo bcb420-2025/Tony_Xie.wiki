@@ -1,3 +1,7 @@
+My assignment 1 notebook is here: [Assignment1.Rmd](https://github.com/bcb420-2025/Tony_Xie/blob/701f39ead6189dd3b2f3c8e95ad35cf62df6704b/Assignment%201/Assignment1.Rmd)
+
+Estimated Duration: 10 hours. Actual Duration: ~20 hours (much of it related to choosing a relevant dataset.
+
 # Searching for a Dataset
 
 I wanted to analyze a dataset related to Alzheimer's disease, and opted to search through NCBI's GEO database using the filters "Expression profiling by high throughput sequencing" and "Homo sapiens", for study type and organism, respectively. 
