@@ -50,7 +50,7 @@ But the biological coefficient of variation across average counts was a horizont
 
 All of this suggested that the supplemental data was already processed with steps that the authors did not clearly annotate in their paper. Thus, I opted to select a different dataset.
 
-# Final Dataset
+# Final Dataset Choice
 
 I ended up selecting this dataset: [GSE266358](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE266358). The dataset is still focused on Alzheimer's. In particular, it examines a specific PSEN1 mutation in brain organoids in relation to their isogenic controls, among a host of other conditions (addition of congenic microglia, BACE-1 inhibition. iPSC usage). I want to focus exclusively on the impact of genotype (PSEN1 Delta-E9 mutation vs isogenic control) on the transcriptional signatures of untreated brain organoids.
 
