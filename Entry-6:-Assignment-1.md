@@ -77,7 +77,16 @@ Generating the MDS plot, I obtain:
 
 Luckily, each condition clusters together, and is extremely distinct from the other conditions. I suppose this is a good omen for the differential gene expression analysis down the line. 
 
- 
+Downstream analysis techniques for differential gene expression assumes that the RNA-seq datset follows the negative binomial distribution. Generating the mean-variance plot:  
 
+![GSE266358_mean_variance](https://github.com/user-attachments/assets/685f3100-3d9b-42f9-a049-28b04dccdc1e)
+
+The data (tagwise, common, raw) all seems to follow the trendline negative binomial distribution (in blue), suggesting that the assumptions will be met.
+
+After extracting HUGO gene ids using biomaRt, eliminating the rows whose HUGO gene symbols were <NA> was an easy decision -- the ensembl records were retired and no longer existed. However, removing the ENSEMBL ids that mapped to "blank" (empty string) HUGO ids required much more thought. I'm not exactly sure why those ENSEMBL ids had no HUGO ids: it seems long non-coding RNAs and pseudogenes were vastly overrepresented, but more statistical analysis would be required to truly reach a conclusion.
+
+There was only a single duplicate expression column by HUGO gene symbol; this appeared to be a result of transcript variants, and I resolved it by merging the two rows. 
+
+Overall, the data seems ready for downstream analysis: the two conditions clustered well (separately from each other), and roughly follows the negative bionomial distribution. I opted to use a more stringent filter, which might be relaxed a little more when I actually conduct the differential gene expression analysis. 
 
 
