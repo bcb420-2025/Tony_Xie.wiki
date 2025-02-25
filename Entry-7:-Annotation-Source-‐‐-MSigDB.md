@@ -35,7 +35,7 @@ Yes, the annotation set is updated on a 6-month basis, paralleling the releases 
 
 **4) Where can I find this data?**
 
-Here is the download link for the comprehensive set of MSigDB human gene sets (in .json format) as of 2024: [https://www.gsea-msigdb.org/gsea/msigdb/download_file.jsp?filePath=/msigdb/release/2024.1.Hs/msigdb_v2024.1.Hs_json_files_to_download_locally.zip]
+Here is the download link for the comprehensive set of MSigDB human gene sets (in .json format) as of 2024: [https://www.gsea-msigdb.org/gsea/msigdb/download_file.jsp?filePath=/msigdb/release/2024.1.Hs/msigdb_v2024.1.Hs_json_files_to_download_locally.zip link]
 
 **5) How is the data formatted and released? Does it exist in some sort of standard file format?**
 
