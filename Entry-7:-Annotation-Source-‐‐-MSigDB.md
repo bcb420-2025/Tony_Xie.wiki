@@ -1,9 +1,9 @@
-Estimated Time:
-Actual Time:
+Estimated Time: 1 hour
+Actual Time: 1 hour (yay!)
 
 **1) What sort of data is it? What sort of information does it offer us?**
 
-The Molecular Signatures Database (MSigDB) is a database of annotated gene sets that is commonly used for gene set enrichment analysis. The database contains annotated gene set information for both mice and humans. MSigDB has seven human collections labelled C1-C8, which group (and annotate) genes by:
+The Molecular Signatures Database (MSigDB) is a database of annotated gene sets that is commonly used for gene set enrichment analysis. The database contains annotated gene set information for both mice and humans. Note that MSigDB aggregates annotation data from a variety of sources, in addition to providing its own (when it comes to cancer, immune cell databases). MSigDB has eight human collections labelled C1-C8, which group (and annotate) genes by:
 * their location in the human genome (C1)
 * canonical pathways and experimental signatures curated from publications -- some from Reactome (C2)
 * genes sharing cis-regulatory motifs up (most often transcription factor binding sites) (C3)
