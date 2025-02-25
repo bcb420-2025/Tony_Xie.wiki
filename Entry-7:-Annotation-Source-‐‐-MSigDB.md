@@ -1,7 +1,7 @@
 Estimated Time:
 Actual Time:
 
-1) What sort of data is it? What sort of information does it offer us?
+**1) What sort of data is it? What sort of information does it offer us?**
 
 The Molecular Signatures Database (MSigDB) is a database of annotated gene sets that is commonly used for gene set enrichment analysis. The database contains annotated gene set information for both mice and humans. MSigDB has seven human collections labelled C1-C8, which group (and annotate) genes by:
 * their location in the human genome (C1)
@@ -19,7 +19,7 @@ This definitions are directly available on their website ([here](https://www.gse
 
 Liberzon, A. et al. 2016. The Molecular Signatures Database (MSigDB) hallmark gene set collection. _Cell Syst._ 1(6):417-425. doi: https://doi.org/10.1016/j.cels.2015.12.004.
 
-2) When and where was it published? Was it published?
+**2) When and where was it published? Was it published?**
 
 Aside from the 2015 publication listed above, which detailed the release of MSigDB's hallmark gene set collection, the database has been published at least three more times, once in 2011 in _Bioinformatics_, once in 2014 as a protocol in _Methods in Molecular Biology_, vol 1150, as well as in 2023 where support for mouse data was extended. The citations to each source are below:
 
@@ -29,19 +29,18 @@ Liberzon, A. 2014. A description of the molecular signatures database (MSigDB) w
 
 Castanza, A.S. et al. Extending support for mouse data in the Molecular Signatures Database (MSigDB). _Nat Methods_ 20:1619-1620 (2023).
 
-3) Is this annotation set updated regularly or is it a static source?
+**3) Is this annotation set updated regularly or is it a static source?**
 
 Yes, the annotation set is updated on a 6-month basis, paralleling the releases of the public databases (Ensembl, Gene Ontology, Reactome) that it partly relies on. 
 
-4) Where can I find this data?
+**4) Where can I find this data?**
 
 Here is the download link for the comprehensive set of MSigDB human gene sets (in .json format) as of 2024: [https://www.gsea-msigdb.org/gsea/msigdb/download_file.jsp?filePath=/msigdb/release/2024.1.Hs/msigdb_v2024.1.Hs_json_files_to_download_locally.zip]
 
-5) How is the data formatted and released? Does it exist in some sort of standard file format?
+**5) How is the data formatted and released? Does it exist in some sort of standard file format?**
 
 Aside from JSON file format, MSigDB gene set annotations exist as GMT files and as a SQLite database. Additionally, individual gene annotations can be downloaded as chip files. 
 
+**6) What identifiers are associated with these annotations?**
 
-6) What identifiers are associated with these annotations?
-
-A variety of identifiers 
+Aside from HGNC, the annotations are associated with UniProt, RefSeq, Phalanx, NCBI, Illumina, Ensembl, Codelink, Clariom, Agilent, and AFFY (the vast majority of major identifiers). 
