@@ -19,3 +19,38 @@ bonferonni -> divides overly stringent -> simply divides p-value by number of co
 prof prefers BH. 
 
 in prof example, adds patient info (put the actual factor to stratify for last
+
+
+estimating dispersion using normalized values: 
+
+genes of interest:
+- NEUROD1: https://pmc.ncbi.nlm.nih.gov/articles/PMC3967760/ (down regulated)
+- GABRA1: https://www.science.org/doi/10.1126/sciadv.abb5398 (down regulated)
+
+Original Paper: Link between amyloid B and ferroptosis pathway
+- Treatment strategies targeting beta amyloid and neurofibrillary tangles are generally ineffective
+- ferroptosis -> iron accumulation-related and lipid peroxidase-driven
+- ferroptosis-related genes are diff. expressed in AD pathology
+- does an interaction between beta amyloid and ferroptosis exist?
+- Gpx4 is an interesting target -> an antioxidant enzyme that's a key ferroptosis regulator (regulation differs along disease progression, though, so be careful)
+- differential expression of AD organoids to isogenic controls -> activation of ferroptotic pathway
+- some important ones: ferritin, ferroportin, NCAO4, GPX4, 4HNE
+
+For the actual brain organoid study:
+- they first looked at neuronal progenitor cells differentiated from iPSCs -> decrease in HMOX1 and Serotransferrin (TF), enrichment of Glutathione synthetase (GSS) and ceruloplasmin (CP) -> at early stages, increased resistance to ferroptosis
+- then, generated brain organoids by cultivating cells for 100 days (for maturation)
+- AD organoids downregulated MAP1LC3A, ACSL6, GCH1, PRNP
+- upregulated GCLC, SAT1, FTl, HMOX1, SLC39A14, TP53, STA2, among others
+- figure 5B -> there are quite a few to star
+
+these are all ferroptosis-related genes
+
+(note that I may have removed some of them...)
+
+only 10 of the ferroptosis-related genes are expressed at a sufficiently high level in our dataset (not very many...) 
+- maybe go back and change it a little bit?
+- double check this when you go back
+- the dataset is from the WP dataset (provided by MSigDB)
+
+
+
