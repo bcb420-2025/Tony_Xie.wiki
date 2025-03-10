@@ -53,4 +53,17 @@ only 10 of the ferroptosis-related genes are expressed at a sufficiently high le
 - the dataset is from the WP dataset (provided by MSigDB)
 
 
+As a refresher from Assignment 1, the subset of replicates I used for the analysis and their corresponding annotations were the following: 
+
+<img width="471" alt="Screenshot 2025-03-10 at 4 00 21 PM" src="https://github.com/user-attachments/assets/6a18a67d-d9b0-4896-bfd8-3714f5fdd61e" />
+
+Where the first four brain organoid samples were annotated as PSEN1 DeltaE9 mutants, and the latter four were annotated as isogenic controls. Something was a little fishy, though. These annotations---taken from GEOQuery---did not match the names of the sample files depicted on the GEO page here:
+
+<img width="222" alt="Screenshot 2025-03-10 at 4 03 05 PM" src="https://github.com/user-attachments/assets/5157b99d-49f8-45a2-84e9-f45fbcaaa332" />
+
+<img width="222" alt="Screenshot 2025-03-10 at 4 03 05 PM" src="https://github.com/user-attachments/assets/e254f4e0-3fa7-4f98-b950-96b184845a4e" />
+
+More specifically, the annotations seem to be opposite to the sample file names, and it was unclear which one was correct. 
+
+After running the differential gene expression analysis with my model design, I realized something was off. 
 
