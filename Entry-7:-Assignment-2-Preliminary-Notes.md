@@ -65,5 +65,34 @@ Where the first four brain organoid samples were annotated as PSEN1 DeltaE9 muta
 
 More specifically, the annotations seem to be opposite to the sample file names, and it was unclear which one was correct. 
 
-After running the differential gene expression analysis with my model design, I realized something was off. 
+First, I opted to go with the annotations grabbed with GEOQuery, obtaining the following design matrix:
+
+<img width="427" alt="Screenshot 2025-03-10 at 4 07 44 PM" src="https://github.com/user-attachments/assets/b6a43bbc-b8d3-4592-9d0d-5ccf879f28a1" />
+
+Using this matrix, I would theoretically obtain fold changes of the isogenic control to mutant expression levels (ie. a positive fold change indicates greater expression levels in the mutant). 
+
+As Professor Isserlin mentioned in lecture, I opted to use the edgeR package to estimate statistically significant differential expression levels under the understanding that models taking in account the negative binomial distribution of RNAseq were more sensitive than pure linear models. Over 5000 genes met the p-value threshold of 0.05, and over 3500 met a threshold of 0.05 adjusted via Benjamni-Hochberg correction. 
+
+The original paper by Majernikova et al. identified 14 significantly differentially expressed ferroptosis-related genes using a p-value cutoff adjusted for multiple hypothesis testing. They depicted the fold changes as follows:
+
+<img width="273" alt="Screenshot 2025-03-10 at 4 12 36 PM" src="https://github.com/user-attachments/assets/a4058852-8a1c-4877-b96d-face4b2b5180" />
+
+Where genes like SAT1 and HMOX1 were overexpressed in PSEN1 DeltaE9 mutants, while GCH1 was significantly underexpressed. However, with my analysis using edgeR and the model matrix based on the GEOQuery annotations, I obtained the following: 
+
+<img width="600" alt="Screenshot 2025-03-10 at 4 21 52 PM" src="https://github.com/user-attachments/assets/629ee5eb-9ba8-4e14-90af-c6a41fbdd949" />
+
+In essence, all the upregulated ferroptosis genes in the paper were underregulated here, and vice versa. Thus, I realized the names of sample files---and not the QEOQuery annotations---were correct. I changed the sample info annotations as follows:
+ 
+<img width="470" alt="Screenshot 2025-03-10 at 4 24 35 PM" src="https://github.com/user-attachments/assets/a9fb9e58-cff0-4b5b-b594-6a147f6e6b22" />
+
+Used the following design matrix:
+
+<img width="421" alt="Screenshot 2025-03-10 at 4 26 08 PM" src="https://github.com/user-attachments/assets/e6021dbb-c2c9-4651-9283-84179214a64b" />
+
+And obtained these fold change and statistical values for the ferroptosis-related gene expression:
+
+<img width="593" alt="Screenshot 2025-03-10 at 4 27 52 PM" src="https://github.com/user-attachments/assets/c9190664-cd6d-4647-b9ea-48101993a8d6" />
+
+Which match the results in the paper, as desired. 
+
 
