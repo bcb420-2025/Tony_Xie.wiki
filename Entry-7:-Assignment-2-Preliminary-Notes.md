@@ -87,3 +87,17 @@ Observing the top 10 genes by adjusted p-value (using Benjamni-Hochberg correcti
 <img width="669" alt="Screenshot 2025-03-11 at 3 02 32 AM" src="https://github.com/user-attachments/assets/5ba3590c-4e6f-4636-b0a6-d500b03c18a7" />
 
 Many of the up-regulated genes are transcription factors involved in neurodevelopment. PSEN1 is an important player in neurodevelopment, and thus somewhat strange to see that this is the case. Maybe this is due to the not-necessarily loss-of-function nature of the PSEN1 DeltaE9 mutation. In literature, it has been shown that PSEN1 DeltaE9 is dominant negative, in that the mutated catalytic site is a poison subunit for the gamma-secretase complex responsible for cleaving APP into beta amyloid. However, it is mildly unclear how the mutation affects PSEN1's other roles. Perhaps they are enahanced, which is why most of the up-regulated genes are involved in neurodevelopment? I'm not sure. 
+
+Finally, conducting gene set enrichment analysis, I observed the following (for my upregulated set: 
+
+<img width="1027" alt="up_KEGG" src="https://github.com/user-attachments/assets/814c5695-c3f6-4de9-9492-a1fcbc882a64" />
+
+For my downregulated set:
+
+<img width="1022" alt="down_KEGG" src="https://github.com/user-attachments/assets/dfeb9b6a-0240-4f4e-8cad-e28b03d805e6" />
+
+For all differentially expressed genes:
+
+<img width="1020" alt="all_KEGG" src="https://github.com/user-attachments/assets/8baa732b-350d-4bf2-8ba2-99cb2724aefe" />
+
+The numbers don't quite add up for the differentially expressed genes... I'm not exactly sure why. Since the upregulated and downregualted sets had about 3400 matches, I feel like the complete differentially expressed gene matches should also be around 3400. Where did the 400 remaining ones go? Cause for later analysis...
