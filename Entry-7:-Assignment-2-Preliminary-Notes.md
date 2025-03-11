@@ -2,51 +2,37 @@
 
 Estimated time: 15 hours. Actual time: more like 20 (I underestimated the amount of time I would take to find suitable gene sets).
 
+## Preliminary Thoughts
+
 Some preliminary notes on the direction of the assignment:
 - Comparing Limma, edgeR and DESEQ2, Limma is the oldest and designed for microarray expression. DESEQ2 and edgeR are much better suited for RNAseq analysis, as they take into consideration the negative binomial distribution of the counts into their linear models determining statistical significance.
 - I should use the MDS plot to justify my design matrix and the conditions that I'm investigating. In assignment 1, the control and test conditions clustered well separately, and I'm confident that I'll come across many significant differentially expressed genes. 
 - It's interesting to the consider the design matrix as an actual matrix. Categorical variables are encoded with factors (either 0 or 1)
-- The general p-value (then correction)
-- for multiple hypothesis testing, when you're making a ton of comparisons
-- as interests performed increases, likelihood of positive result from change increases
+- The general p-value is often not sufficient to determine statistical significance. With differential expression analysis, one is conducting thousands of tests, and multiple hypothesis testing is needed.
+- Bonferonni divides the p-value by the number of tests. THis accounts for the familywise error rate (odds of a single test being a false positive) and is often considered too rigorous. 
+- Benjamni-Hochberg is generally preferred.
 
-bonferonni -> divides overly stringent -> simply divides p-value by number of comparisons
-prof prefers BH. 
+## Thoughts on the original paper and on a ferroptosis focus
 
-in prof example, adds patient info (put the actual factor to stratify for last
-
-
-estimating dispersion using normalized values: 
-
-genes of interest:
-- NEUROD1: https://pmc.ncbi.nlm.nih.gov/articles/PMC3967760/ (down regulated)
-- GABRA1: https://www.science.org/doi/10.1126/sciadv.abb5398 (down regulated)
-
-Original Paper: Link between amyloid B and ferroptosis pathway
-- Treatment strategies targeting beta amyloid and neurofibrillary tangles are generally ineffective
-- ferroptosis -> iron accumulation-related and lipid peroxidase-driven
-- ferroptosis-related genes are diff. expressed in AD pathology
-- does an interaction between beta amyloid and ferroptosis exist?
+Reading it over again, here are some important things to consider:
+- Treatment strategies targeting beta amyloid and neurofibrillary tangles are generally ineffective, which is why the authors were motivated to identify alternative pathogenic mechanisms of Alzheimer's
+- Ferroptosis is iron accumulation-related and lipid peroxidase-driven
+- Ferroptosis-related genes are differentially expressed in AD pathology, as shown in mouse models. 
+- Does an interaction between beta amyloid and ferroptosis exist? Ie. does diminishing ferroptosis decrease beta amyloid deposits. Furthermore, does reducing beta amyloid diminish ferroptosis?
 - Gpx4 is an interesting target -> an antioxidant enzyme that's a key ferroptosis regulator (regulation differs along disease progression, though, so be careful)
 - differential expression of AD organoids to isogenic controls -> activation of ferroptotic pathway
 - some important ones: ferritin, ferroportin, NCAO4, GPX4, 4HNE
 
-For the actual brain organoid study:
-- they first looked at neuronal progenitor cells differentiated from iPSCs -> decrease in HMOX1 and Serotransferrin (TF), enrichment of Glutathione synthetase (GSS) and ceruloplasmin (CP) -> at early stages, increased resistance to ferroptosis
-- then, generated brain organoids by cultivating cells for 100 days (for maturation)
-- AD organoids downregulated MAP1LC3A, ACSL6, GCH1, PRNP
-- upregulated GCLC, SAT1, FTl, HMOX1, SLC39A14, TP53, STA2, among others
-- figure 5B -> there are quite a few to star
+For the actual RNAseq study on the brain organoids:
+- they first looked at neuronal progenitor cells differentiated from iPSCs, which showed a decrease in HMOX1 and Serotransferrin (TF), enrichment of Glutathione synthetase (GSS) and ceruloplasmin (CP). This implies that at early stages, Alzheimer's genotypes may have increased resistance to ferroptosis
+- Then, generated brain organoids by cultivating cells for 100 days (for full maturation). By day 50, plaque formation was already significant. 
+- AD organoids downregulated MAP1LC3A, ACSL6, GCH1, PRNP, while upregulated GCLC, SAT1, FTl, HMOX1, SLC39A14, TP53, STA2, among others. These are all ferroptosis-related genes.
+- This is demonstrated in figure 5B  here:
 
-these are all ferroptosis-related genes
+I should focus on ferroptosis-related gene sets for my gene-set enrichment analysis. 
+- Both KEGG and WikiPathways have gene sets for ferroptosis. Make sure to test both of them. 
 
-(note that I may have removed some of them...)
-
-only 10 of the ferroptosis-related genes are expressed at a sufficiently high level in our dataset (not very many...) 
-- maybe go back and change it a little bit?
-- double check this when you go back
-- the dataset is from the WP dataset (provided by MSigDB)
-
+## Data Analysis for Assignment 2
 
 As a refresher from Assignment 1, the subset of replicates I used for the analysis and their corresponding annotations were the following: 
 
