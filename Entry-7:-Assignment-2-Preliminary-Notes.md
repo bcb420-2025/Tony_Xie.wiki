@@ -1,17 +1,12 @@
-Limma, edgeR and DEseq2:
-- Limma is designed for microarray expression -> edgeR is better suited
-- they use linear models (how they do so is a little unclear right now, though)
+# Assignment 2
 
-Use an MDS plot first to see if there's clear separation between the conditions
+Estimated time: 15 hours. Actual time: more like 20 (I underestimated the amount of time I would take to find suitable gene sets).
 
-use the model matrix function first to define the model design
-- dimensions are number of samples against number of factors (factor values are encoded as 1, 0)
-
-then, empirical bayes function (based on the linear model), and get the top results 
-
-look into rnaseq distributions...
-
-get general p-value (then correction)
+Some preliminary notes on the direction of the assignment:
+- Comparing Limma, edgeR and DESEQ2, Limma is the oldest and designed for microarray expression. DESEQ2 and edgeR are much better suited for RNAseq analysis, as they take into consideration the negative binomial distribution of the counts into their linear models determining statistical significance.
+- I should use the MDS plot to justify my design matrix and the conditions that I'm investigating. In assignment 1, the control and test conditions clustered well separately, and I'm confident that I'll come across many significant differentially expressed genes. 
+- It's interesting to the consider the design matrix as an actual matrix. Categorical variables are encoded with factors (either 0 or 1)
+- The general p-value (then correction)
 - for multiple hypothesis testing, when you're making a ton of comparisons
 - as interests performed increases, likelihood of positive result from change increases
 
@@ -97,10 +92,12 @@ Which match the results in the paper, as desired. Generating a volcano plot for 
 
 <img width="663" alt="Screenshot 2025-03-11 at 3 04 24 AM" src="https://github.com/user-attachments/assets/d81c5eff-a6be-4c91-9000-4e63eb631564" />
 
+In total over 3500 genes met the threshold cutoff, which is to be expected given how well the samples for each condition clustered together. 
+
 Unfortunately, many of the ferroptosis-related genes are closer to the bottom of the volcano plot, suggesting that other pathways may dominate the differentially expressed genes list. 
 
 Observing the top 10 genes by adjusted p-value (using Benjamni-Hochberg correction), we see:
 
 <img width="669" alt="Screenshot 2025-03-11 at 3 02 32 AM" src="https://github.com/user-attachments/assets/5ba3590c-4e6f-4636-b0a6-d500b03c18a7" />
 
-
+Many of the up-regulated genes are transcription factors involved in neurodevelopment. PSEN1 is an important player in neurodevelopment, and thus somewhat strange to see that this is the case. Maybe this is due to the not-necessarily loss-of-function nature of the PSEN1 DeltaE9 mutation. In literature, it has been shown that PSEN1 DeltaE9 is dominant negative, in that the mutated catalytic site is a poison subunit for the gamma-secretase complex responsible for cleaving APP into beta amyloid. However, it is mildly unclear how the mutation affects PSEN1's other roles. Perhaps they are enahanced, which is why most of the up-regulated genes are involved in neurodevelopment? I'm not sure. 
