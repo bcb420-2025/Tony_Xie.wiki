@@ -93,6 +93,14 @@ And obtained these fold change and statistical values for the ferroptosis-relate
 
 <img width="593" alt="Screenshot 2025-03-10 at 4 27 52 PM" src="https://github.com/user-attachments/assets/c9190664-cd6d-4647-b9ea-48101993a8d6" />
 
-Which match the results in the paper, as desired. 
+Which match the results in the paper, as desired. Generating a volcano plot for the differentially expressed results and plotting the differentially expressed ferroptosis-related genes, we see:
+
+<img width="663" alt="Screenshot 2025-03-11 at 3 04 24 AM" src="https://github.com/user-attachments/assets/d81c5eff-a6be-4c91-9000-4e63eb631564" />
+
+Unfortunately, many of the ferroptosis-related genes are closer to the bottom of the volcano plot, suggesting that other pathways may dominate the differentially expressed genes list. 
+
+Observing the top 10 genes by adjusted p-value (using Benjamni-Hochberg correction), we see:
+
+<img width="669" alt="Screenshot 2025-03-11 at 3 02 32 AM" src="https://github.com/user-attachments/assets/5ba3590c-4e6f-4636-b0a6-d500b03c18a7" />
 
 
