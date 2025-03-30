@@ -1,6 +1,6 @@
-Estimated Duration: 20 min
+Estimated Duration: 30 min
 
-Actual Duration: 20 min (nice!)
+Actual Duration: 30 min (so a pretty good estimation)
 
 # Parameters and Reasons for Them
 
