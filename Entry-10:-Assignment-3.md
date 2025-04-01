@@ -1,7 +1,39 @@
 
+<img width="985" alt="KEGG subscription" src="https://github.com/user-attachments/assets/7d4aa2c5-7279-43d0-af03-a5f15860bc86" />
+
+
+<img width="1420" alt="GSEA_top10_upregulated_sets" src="https://github.com/user-attachments/assets/63320fff-fd07-4812-9598-206a0de62d8e" />
+
+
+<img width="1422" alt="GSEA_top10_downregulated_sets" src="https://github.com/user-attachments/assets/16919625-9251-4910-826c-bbf748426b20" />
+
+
+
+
 Settings for Cytoscape Enrichment Mapper:
 
 <img width="912" alt="Screenshot 2025-03-31 at 2 23 41 AM" src="https://github.com/user-attachments/assets/723e9e2d-950e-4b5d-a2b9-ec86d6a046ac" />
 
 Note that I used the results from the non-thresholded overrepresentation analysis. Random walk
+
+
+Initial
+
+<img width="656" alt="initial_EM_FDR0 01" src="https://github.com/user-attachments/assets/01f514ef-3b32-48bb-b6f2-c0c320c1babd" />
+
+Compound spring embedder
+
+<img width="630" alt="Compound_Spring_Embedder" src="https://github.com/user-attachments/assets/aec5b1f6-f71c-4f7e-9625-f1df8915a419" />
+
+EM publication ready:
+
+<img width="1025" alt="EM_publication_ready" src="https://github.com/user-attachments/assets/e96bd570-0bce-482a-8ee7-e7e6c8599112" />
+
+EM pbulication ready with final:
+
+<img width="1265" alt="EM_publication_ready_with_label" src="https://github.com/user-attachments/assets/a248bdeb-b6c7-4794-968f-be8786e5a710" />
+
+theme network with labels
+
+<img width="981" alt="theme_network_with_labels" src="https://github.com/user-attachments/assets/73ddad81-1baf-4c53-b3b5-c9e4b4ac478a" />
 
