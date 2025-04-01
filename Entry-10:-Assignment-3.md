@@ -11,7 +11,11 @@ I also tried downloading the KEGG PATHWAYS database from g:Profiler, but it seem
 
 <img width="233" alt="Screenshot 2025-04-01 at 5 25 25 PM" src="https://github.com/user-attachments/assets/d7925067-cf1a-4381-8888-cd9e9033bd00" />
 
-Since I can't access KEGG, I've decided to follow the process from the GSEA assignment and download one of the datasets available on the Bader lab website. I'm not quite interested in GO Biological Pathways; I searched GO for any relevant annotations related to ferroptosis but all of them contained fewer than 5 genes, surprisingly. 
+Since I can't access KEGG, I've decided to follow the process from the GSEA assignment and download one of the datasets available on the Bader lab website. I'm not quite interested in GO Biological Pathways; I searched GO for any relevant annotations related to ferroptosis but all of them were not very comprehensive. The largest annotation group, titled "regulation of ferroptosis" (GO:0110075), only contained 23 genes, and did not include TP53, SAT1, or SAT2 (the primary genes for investigation from Assignment 2.  
+
+
+
+Thus, I've chosen to download their "Human_AllPathways_noPFOCR" GMT file from their most recent March 1st release.
 
 
 <img width="1420" alt="GSEA_top10_upregulated_sets" src="https://github.com/user-attachments/assets/63320fff-fd07-4812-9598-206a0de62d8e" />
