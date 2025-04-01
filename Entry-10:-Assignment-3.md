@@ -11,15 +11,21 @@ I also tried downloading the KEGG PATHWAYS database from g:Profiler, but it seem
 
 <img width="233" alt="Screenshot 2025-04-01 at 5 25 25 PM" src="https://github.com/user-attachments/assets/d7925067-cf1a-4381-8888-cd9e9033bd00" />
 
-Since I can't access KEGG, I've decided to follow the process from the GSEA assignment and download one of the datasets available on the Bader lab website. I'm not quite interested in GO Biological Pathways; I searched GO for any relevant annotations related to ferroptosis but all of them were not very comprehensive. The largest annotation group, titled "regulation of ferroptosis" (GO:0110075), only contained 23 genes, and did not include TP53, SAT1, or SAT2 (the primary genes for investigation from Assignment 2.  
+Since I can't access KEGG, I've decided to follow the process from the GSEA assignment and download one of the datasets available on the Bader lab website. I'm not quite interested in GO Biological Pathways; I searched GO for any relevant annotations related to ferroptosis but all of them were not very comprehensive. The largest annotation group, titled "regulation of ferroptosis" (GO:0110075), only contained 23 genes, and did not include TP53, SAT1, or SAT2 (the primary genes for investigation from Assignment 2. Thus, I've chosen to download their "Human_AllPathways_noPFOCR" GMT file from their most recent March 1st release.
 
+I then calculated and organized a pre-ranked gene list in the context of differential gene expression analysis between the PSEN1 DeltaE9 mutants and their isogenic controls. The formula I used for rank was multiplying the negative logarithm of the p-value against the sign of the fold change, as shown in the BCB420 slides here: 
 
+<img width="494" alt="Screenshot 2025-04-01 at 5 47 03 PM" src="https://github.com/user-attachments/assets/16214f9f-e00c-4fb8-9fa9-0da1102ae73f" />
 
-Thus, I've chosen to download their "Human_AllPathways_noPFOCR" GMT file from their most recent March 1st release.
+I then ran GSEA with a minimum gene set size of 15 (as small gene sets may become enriched even with the inclusion of only a couple genes) and maximum gene set size of 200 (as large gene sets often contain multiple biological processes and aren't as informative). There were a lot of files in my GSEA results folder: the relevant ones begin with "gsea_report_for_na_pos/neg..."
 
+For the enriched, up-regulated gene sets, I obtained the following:
 
 <img width="1420" alt="GSEA_top10_upregulated_sets" src="https://github.com/user-attachments/assets/63320fff-fd07-4812-9598-206a0de62d8e" />
 
+Contrasting the overrepresented gene sets from KEGG that I obtained through my thresholded analysis with g:Profiler, it was strange to such a high degree of overlap betewen gene sets. All of them have to do with protein synthesis and mRNA translation. I didn't see these gene sets at all previously for Assignment 2. I presume this is because WikiPathways, Reactome, etc. define similar gene sets for the same phenomena. Based on this observation, I've realized the importance of Enrichment Map to at least filter out redundancy in gene set annotation databases. 
+
+For the enriched, down-regulated gene sets, I obtained the following:
 
 <img width="1422" alt="GSEA_top10_downregulated_sets" src="https://github.com/user-attachments/assets/16919625-9251-4910-826c-bbf748426b20" />
 
