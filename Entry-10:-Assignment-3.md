@@ -55,18 +55,20 @@ The sizes of each gene set weren't very apparent, and I decided to exaggerate th
 
 <img width="630" alt="Compound_Spring_Embedder" src="https://github.com/user-attachments/assets/aec5b1f6-f71c-4f7e-9625-f1df8915a419" />
 
-For the publication ready figure, 
-EM publication ready:
+For the publication ready figure, I've chosen to use a circular layout so that the gene description labels don't overlap so much. I was also partially inspired by the examples that Dr. Isserlin showed in class. Here's my initial attempt:
 
 <img width="1025" alt="EM_publication_ready" src="https://github.com/user-attachments/assets/e96bd570-0bce-482a-8ee7-e7e6c8599112" />
 
-EM pbulication ready with final:
+But the blue colouring of the edges now appears a little strange. I organized the graph so that down-regulated gene sets were to the right and bottom, but that isn't at all clear given the large, blue masses everywhere. Instead, I've decided to grey for the edge colour, and also added a legend (inspired by the figure in the tutorial here: https://baderlab.github.io/EnrichmentMap_Protocol/annotate.html) Here's my final publication-ready enrichment map clearly displaying all the gene descriptions (although the font size may be a tad bit small):
 
 <img width="1265" alt="EM_publication_ready_with_label" src="https://github.com/user-attachments/assets/a248bdeb-b6c7-4794-968f-be8786e5a710" />
 
-theme network with labels
+Generating a theme network with AutoAnnotate was suprisingly easy, and I was impressed by the WordCloud feature. After moving around some of the labels manually so that they don't overlap, I've gotten the following:
 
 <img width="981" alt="theme_network_with_labels" src="https://github.com/user-attachments/assets/73ddad81-1baf-4c53-b3b5-c9e4b4ac478a" />
 
+The theme network actually looks quite a bit more aesthetic than the publication-ready figure. (perhaps another advantage of EnrichmentMap)
+
+I ended up pulling the ferroptosis pathway from 
 
 <img width="291" alt="ferroptosis_pathway_left" src="https://github.com/user-attachments/assets/ecfd675a-571b-4366-9b9d-eb929c0303ad" />
