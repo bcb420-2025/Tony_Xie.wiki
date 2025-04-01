@@ -1,5 +1,17 @@
+Estimated Time: 10 Hours;
+Actual Time: 10 Hours!
+
+# Conducting the Non-thresholded Enrichment Analysis
+
+Following the protocol used for the GSEA homework assignment, I opted to run GSEA from R. Initially, I wanted to use KEGG's PATHWAY database for GSEA analysis, but realized that a paid subscription (and lengthy approval process) was required, as shown here:
 
 <img width="985" alt="KEGG subscription" src="https://github.com/user-attachments/assets/7d4aa2c5-7279-43d0-af03-a5f15860bc86" />
+
+I also tried downloading the KEGG PATHWAYS database from g:Profiler, but it seems like they've gone out of their way to exclude it from their data source download package:
+
+<img width="233" alt="Screenshot 2025-04-01 at 5 25 25 PM" src="https://github.com/user-attachments/assets/d7925067-cf1a-4381-8888-cd9e9033bd00" />
+
+Since I can't access KEGG, I've decided to follow the process from the GSEA assignment and download one of the datasets available on the Bader lab website. I'm not quite interested in GO Biological Pathways; I searched GO for any relevant annotations related to ferroptosis but all of them contained fewer than 5 genes, surprisingly. 
 
 
 <img width="1420" alt="GSEA_top10_upregulated_sets" src="https://github.com/user-attachments/assets/63320fff-fd07-4812-9598-206a0de62d8e" />
@@ -37,3 +49,5 @@ theme network with labels
 
 <img width="981" alt="theme_network_with_labels" src="https://github.com/user-attachments/assets/73ddad81-1baf-4c53-b3b5-c9e4b4ac478a" />
 
+
+<img width="291" alt="ferroptosis_pathway_left" src="https://github.com/user-attachments/assets/ecfd675a-571b-4366-9b9d-eb929c0303ad" />
