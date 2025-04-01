@@ -29,24 +29,33 @@ For the enriched, down-regulated gene sets, I obtained the following:
 
 <img width="1422" alt="GSEA_top10_downregulated_sets" src="https://github.com/user-attachments/assets/16919625-9251-4910-826c-bbf748426b20" />
 
+Luckily, these appear much more similar to the results I obtained in Assignment 2. Most of them correspond to synaptic or neurotransmitter activity at some level. 
 
+# Using Cytoscape
 
+I previously used Cytoscape for my BCB330 project. I wasn't a stranger to the program, and this part was quite easy. 
 
-Settings for Cytoscape Enrichment Mapper:
+I downloaded EnrichmentMap from the Cytoscape app store. I then created a new EnrichmentMap, and inputted in the following settings:
 
 <img width="912" alt="Screenshot 2025-03-31 at 2 23 41 AM" src="https://github.com/user-attachments/assets/723e9e2d-950e-4b5d-a2b9-ec86d6a046ac" />
 
-Note that I used the results from the non-thresholded overrepresentation analysis. Random walk
+Note the FDR value here: 0.05. Initially, I actually started off with an FDR value of 0.1, creating this initial enrichment map:
 
+<img width="490" alt="Screenshot 2025-04-01 at 6 00 59 PM" src="https://github.com/user-attachments/assets/04d977f4-ac6b-4297-8e01-434db7e05ca9" />
 
-Initial
+So many results popped up, though, and it was a little overwhelming to decipher the noise from relevant results given the number of singletons. Lots of themes were present in the theme network annotated by AutoAnnotate (here, I did not yet adjust any of the labels):
+
+<img width="518" alt="Screenshot 2025-04-01 at 6 03 59 PM" src="https://github.com/user-attachments/assets/37da8521-edaa-415d-a37e-e7829176a9d8" />
+
+Given the overwhelming number of themes, I decided to cut back the FDR value to 0.01, to focus only on the most enriched subsets. Without any styling, I obtained the following graph:
 
 <img width="656" alt="initial_EM_FDR0 01" src="https://github.com/user-attachments/assets/01f514ef-3b32-48bb-b6f2-c0c320c1babd" />
 
-Compound spring embedder
+The sizes of each gene set weren't very apparent, and I decided to exaggerate them a little more by changing the continuous mapping function. Furthermore, I changed the edge width mapping to overlap rather than similarity coefficient (so that it would correspond better with the absolute magnitude of overlap and be easily comparable with the node size). Here, I experimented with the Compound spring embedder layout given the stylistic changes I mentioned:
 
 <img width="630" alt="Compound_Spring_Embedder" src="https://github.com/user-attachments/assets/aec5b1f6-f71c-4f7e-9625-f1df8915a419" />
 
+For the publication ready figure, 
 EM publication ready:
 
 <img width="1025" alt="EM_publication_ready" src="https://github.com/user-attachments/assets/e96bd570-0bce-482a-8ee7-e7e6c8599112" />
