@@ -69,6 +69,10 @@ Generating a theme network with AutoAnnotate was suprisingly easy, and I was imp
 
 The theme network actually looks quite a bit more aesthetic than the publication-ready figure. (perhaps another advantage of EnrichmentMap)
 
-I ended up pulling the ferroptosis pathway from 
+I ended up pulling the ferroptosis pathway from WikiPathways, and annotated it based on rank, shown here:
+
+![Ferroptosis - Homo sapiens_revised_coloured](https://github.com/user-attachments/assets/6ab7ce55-836c-49fc-8244-a50fcb781473)
+
+Most of the pathway was not quite decipherable in terms of trends, but it was nice to see iron transport and metabolism levels on the left side here:
 
 <img width="291" alt="ferroptosis_pathway_left" src="https://github.com/user-attachments/assets/ecfd675a-571b-4366-9b9d-eb929c0303ad" />
