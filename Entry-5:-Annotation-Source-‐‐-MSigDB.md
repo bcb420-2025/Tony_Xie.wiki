@@ -1,6 +1,6 @@
 **Estimated Time:** 1 hour
 
-**Actual Time:** 1 hour (yay!)
+**Actual Time:**  2 hours (including updates after completing Assignments 2 and 3)
 
 ## Questions
 
@@ -22,13 +22,13 @@ Liberzon, A. et al. 2016. The Molecular Signatures Database (MSigDB) hallmark ge
 
 **Additional notes on MSigDB** -- a new perspective after completing Assignments 2 and 3:
 
-MSigDB was designed for Gene Set Enrichment Analysis. Aggregating gene sets from a wide variety of different annotation sources while providing unique, specialized ones, MSigDB offers researchers the flexibility to determine both determine broad biological trends in expression data as well as more specific ones in the context of disease, etc.
+MSigDB was designed for Gene Set Enrichment Analysis, and is extremely popular for this reason. Combining gene sets from a wide variety of different annotation sources while also providing unique, specialized ones, MSigDB offers researchers the flexibility to determine both determine broad biological trends in expression data as well as more specific ones in the context of disease, etc.
 
 ### 2) When and where was it published? Was it published?
 
-MSigDB was initially published in conjunction with the Gene Set Enrichment Analysis (GSEA) method in 2005 in Proc. Natl. Acad. Sci. MSigDB and GSEA come hand in hand, with the former providing the definitions of the gene sets on which the latter determines enrichment. The third version of MSigDB was published in 2011 in _Bioinformatics_, with increased numbers of gene sets, curation of the canonical pathways database, and improvements to the website. 
+MSigDB was initially published in conjunction with the Gene Set Enrichment Analysis (GSEA) method in 2005 in Proc. Natl. Acad. Sci. MSigDB and GSEA come hand in hand, with the former providing the definitions of the gene sets on which the latter determines enrichment. The third version of MSigDB was published in 2011 in _Bioinformatics_, with increased numbers of gene sets, curation of the canonical pathways database, and improvements to the website. MSigDB was also published as a protocol in 2014 in _Methods in Molecular Biology_, vol 1150. In 2015, a publication was also made with the release of MSigDB's hallmark gene set collection as noted in my answer to question 1. Most recently, a publication detailing extended support for mouse gene sets was made available in 2023 in _Nat Methods_. The citations to each source are below:
 
-Aside from the 2015 publication listed above, which detailed the release of MSigDB's hallmark gene set collection, the database has been published at least three more times, once in 2011 in _Bioinformatics_, once in 2014 as a protocol in _Methods in Molecular Biology_, vol 1150, as well as in 2023 where support for mouse data was extended. The citations to each source are below:
+Subramanian, Aravind, et al. "Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles." Proceedings of the National Academy of Sciences 102.43 (2005): 15545-15550.
 
 Liberzon, A. et al. 2011. Molecular signatures database (MSigDB) 3.0. Bioinformatics 27(12):1732-1740. https://doi.org/10.1093/bioinformatics/btr260
  
@@ -38,7 +38,9 @@ Castanza, A.S. et al. Extending support for mouse data in the Molecular Signatur
 
 ### 3) Is this annotation set updated regularly or is it a static source?
 
-Yes, the annotation set is updated on a 6-month basis, paralleling the releases of the public databases (Ensembl, Gene Ontology, Reactome) that it partly relies on. 
+Yes, the annotation set is updated, with new releases every 4 months - 2 years. As far as I can tell, there is no exact schedule. The most recent release was in August 2024; [here](https://docs.gsea-msigdb.org/#MSigDB/Release_Notes/MSigDB_2024.1.Hs/) is the documentation of the changes made. Since many of MSigDB's gene set collections depend on external annotation sources (KEGG, GO, Reactome, WikiPathways etc.), frequent updates need to be made. Sometimes though, MSigDB lags behind.
+
+**Additional thought:** For this reason, Prof. Isserlin has recommended the use of the Bader Lab EM datasets instead, given their consistent, one month update schedule.  
 
 ### 4) Where can I find this data?
 
