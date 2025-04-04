@@ -72,7 +72,7 @@ I downloaded the g:Profiler results in .csv format to obtain the list of matchin
 - negative regulation of biosynthetic process
 - negative regulation of macromolecule metabolic process
 
-Notably, all the above gene sets are from GO:BP, and each contain well over 200 genes. I somewhat dislike using GO:BP annotations: so many of the above terms are definitely nested within each other, and there seems to be quite a bit of redundancy. Without any further evidence, I assume that TFEC is transcription factor, given how many regulation-related gene sets it belongs to.
+Notably, all the above gene sets are from GO:BP, and each contain well over 200 genes. I somewhat dislike using GO:BP annotations: so many of the above terms are definitely nested within each other, and there seems to be quite a bit of redundancy. Without any further evidence, I assume that TFEC is transcription factor, given how many regulation-related gene sets to which it belongs.
 
 
 [1]: Chen, Gregory M et al. “Consensus on Molecular Subtypes of High-Grade Serous Ovarian Carcinoma.” Clinical cancer research : an official journal of the American Association for Cancer Research vol. 24,20 (2018): 5037-5047. doi:10.1158/1078-0432.CCR-18-0784
