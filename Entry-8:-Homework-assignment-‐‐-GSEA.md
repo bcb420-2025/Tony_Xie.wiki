@@ -1,8 +1,8 @@
-Estimated Duration: 30 min
+**Estimated Duration:** 30 min
 
-Actual Duration: 30 min (so a pretty good estimation)
+**Actual Duration:** 30 min (so a pretty good estimation)
 
-# Parameters and Reasons for Them
+# 1. Parameters and Reasons for Them
 
 I downloaded the most recent gene sets from the Bader Lab repository containing GO biological, no IEA (so that we aren't including computational predictions) and pathways. I did so using code from the tutorial for "running GSEA from R" at the following link: https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gsea-from-within-r.html
 
@@ -26,9 +26,9 @@ Regarding settings:
 - I set the maximum gene set size to 200, which helps filter out very large gene sets that may encompass multiple biological processes and not be as informative. 
 - I set the number of gene set permutations to 1000. Random allocation of genes to gene sets help establish a background to which the results can be compared for statistical significance. We prefer gene set permutations over phenotype permutations, as GSEA's enrichment calculation methods are suboptimal.
 
-# Top Gene Sets Returned
+# 2. Top Gene Sets Returned
 
-## Upregulated genes in immunoreactive ovarian cancer samples
+## Enriched gene sets in immunoreactive ovarian cancer samples
 
 For negative scores (upregulation in immunoreactive ovarian cancer samples), I got the following table:
 
@@ -38,7 +38,7 @@ _Table 1: Top 10 overrepresented gene sets in immunoreactive ovarian cancer samp
 
 The top gene set returned is "Hallmark Interferon Alpha Response", with p-value 0.000, enrichment score -0.86, normalized enrichment score -2.89 and FDR 0.00. There are 1188 total genes in the leading edge (around 7% of the total number of genes), and the top gene associated with the dataset is PROCR, the Protein C receptor. 
 
-## Upregulated genes in mesenchymal ovarian cancer samples
+## Enriched gene sets in mesenchymal ovarian cancer samples
 
 For positive scores (upregulation in mesenchymal ovarian cancer samples), I got the following table: 
 
