@@ -44,11 +44,13 @@ Yes, the annotation set is updated, with new releases every 4 months - 2 years. 
 
 ### 4) Where can I find this data?
 
-Here is the download link for the comprehensive set of MSigDB human gene sets (in .json format) as of 2024: (https://www.gsea-msigdb.org/gsea/msigdb/download_file.jsp?filePath=/msigdb/release/2024.1.Hs/msigdb_v2024.1.Hs_json_files_to_download_locally.zip)[link]
+Any of the major collections (C1-C8) can be found and downloaded [here](https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp#C2) on the MSigDB website. 
 
 ### 5) How is the data formatted and released? Does it exist in some sort of standard file format?
 
-Aside from JSON file format, MSigDB gene set annotations exist as GMT files and as a SQLite database. Additionally, individual gene annotations can be downloaded as chip files. 
+Because MSigDB is tied to GSEA, its dataset collections are formatted most prominently as GMT files with gene identifiers available as HGNC symbols or NCBI (Entrez) Gene IDs. Aside from this, the data can be downloaded in the form of JSON bundles. 
+
+Individual geneset annotations can be downloaded as GRP, GMT, XML, JSON or TSV files. As an example, [here's the page](https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/KEGG_MEDICUS_REFERENCE_SEROTONIN_METABOLISM.html) to the KEGG Medicus Serotonin Metabolism gene set stored in MSigDB.
 
 ### 6) What identifiers are associated with these annotations?
 
