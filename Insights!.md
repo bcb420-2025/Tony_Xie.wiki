@@ -1,3 +1,5 @@
 1. **RNA-seq data follows a negative binomial distribution**, and that's why analyses tailored towards microarray expression data (which follow a normal distribution) are so incompatible with it.
 
-2. 
+2. **Statistical significance** determined through p-values and multiple hypothesis-corrected methods is much more important than **fold-change** values in differential gene expression analysis. I was initially confused by the infrastructure needed to analyse RNA-seq data, but given the rigorous background required to assess the significance properly, it all makes sense now. 
+
+3. **Enrichment Maps help eliminate redundancy in gene set enrichment/overrepresentation analysis**. For my BCB330 project almost 2 years ago, my gene set enrichment results via GO were highly redundant (exacerbated by GO's nesting structure), and this insight would've helped me so much back then....
