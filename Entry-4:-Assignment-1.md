@@ -16,7 +16,7 @@ As a second option, I tried this dataset: [GSE280268](https://www.ncbi.nlm.nih.g
 
 This dataset contained transcriptomic signatures for various brain tissue across patients with Alzheimer's disease and dementia with Lewy bodies. Reading through the paper, it was mildly unclear what kind of data the supplementary file produced. The "gsm" descriptions suggested that the files contained RSEM data (which should have been good enough for the assignment), so I opted to download the dataset and go through the next stages of analysis. 
 
-## Analysis of GSE280268
+# Analysis of GSE280268 and associated failures
 
 I focused on a subset of the supplemental files that contained hippocampus data in Alzheimer's patients and healthy controls. There were five replicates for each condition. I generated this table containing information about the samples:
 
@@ -56,11 +56,15 @@ But the biological coefficient of variation across average counts was a horizont
 
 All of this suggested that the supplemental data was already processed with steps that the authors did not clearly annotate in their paper. Thus, I opted to select a different dataset.
 
-# Final Dataset Choice
+# Analysis of GSE266358 -- Final Dataset Choice
 
 I ended up selecting this dataset: [GSE266358](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE266358). The dataset is still focused on Alzheimer's. In particular, it examines a specific PSEN1 mutation in brain organoids in relation to their isogenic controls, among a host of other conditions (addition of congenic microglia, BACE-1 inhibition. iPSC usage). I want to focus exclusively on the impact of genotype (PSEN1 Delta-E9 mutation vs isogenic control) on the transcriptional signatures of untreated brain organoids.
 
-There was one minor mishap, being that the supplemental file provided was a .TAR file. Extracting it revealed 32 .txt files, each corresponding to a different sample. I spent some time developing a workflow organizing all of this data into a single data frame for further analysis. Prior to filtering, the data looked like this: 
+There was one minor mishap, being that the supplemental file provided was a .TAR file. Extracting it revealed 32 .txt files, each corresponding to a different sample. I spent some time developing a workflow organizing all of this data into a single data frame for further analysis, and I've put the code in my Assignment 1 writeup. 
+
+## Filtering and Normalization
+
+Prior to filtering, the data looked like this: 
  
 ![density1_GSE266358](https://github.com/user-attachments/assets/84d0d3f4-7683-47ee-ad73-75836fa6409e)
 
@@ -89,7 +93,11 @@ Downstream analysis techniques for differential gene expression assumes that the
 
 The data (tagwise, common, raw) all seems to follow the trendline negative binomial distribution (in blue), suggesting that the assumptions will be met.
 
-After extracting HUGO gene ids using biomaRt, eliminating the rows whose HUGO gene symbols were <NA> was an easy decision -- the ensembl records were retired and no longer existed. However, removing the ENSEMBL ids that mapped to "blank" (empty string) HUGO ids required much more thought. I'm not exactly sure why those ENSEMBL ids had no HUGO ids: it seems long non-coding RNAs and pseudogenes were vastly overrepresented, but more statistical analysis would be required to truly reach a conclusion.
+## Extracting HGNC symbols
+
+After extracting HUGO gene ids using biomaRt, eliminating the rows whose HUGO gene symbols were <NA> was an easy decision -- the ensembl records were retired and no longer existed. Again, the code for this is an Assignment 1, which I've chosen to omit here to prevent making this journal entry any longer. 
+
+However, removing the ENSEMBL ids that mapped to "blank" (empty string) HUGO ids required much more thought. I'm not exactly sure why those ENSEMBL ids had no HUGO ids: it seems long non-coding RNAs and pseudogenes were vastly overrepresented, but more statistical analysis would be required to truly reach a conclusion. Long ncRNAs and pseudogenes not mapping to ENSEMBL ids makes sense, given that they are understudied. 
 
 There was only a single duplicate expression column by HUGO gene symbol; this appeared to be a result of transcript variants, and I resolved it by merging the two rows. 
 
