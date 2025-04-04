@@ -2,7 +2,9 @@ My assignment 1 notebook is here: [Assignment1.Rmd](https://github.com/bcb420-20
 
 Please note that there are two other files in my Assignment 1 directory required to generate the reference list (a .bib file and a .csl file), and must be in the same working directory as the notebook. The link to the complete directory (containing three files, including the notebook) is [here](https://github.com/bcb420-2025/Tony_Xie/tree/701f39ead6189dd3b2f3c8e95ad35cf62df6704b/Assignment%201)
 
-Estimated Duration: 10 hours. Actual Duration: ~20 hours (much of it related to choosing a relevant dataset.
+**Estimated Duration:** 10 hours. 
+
+**Actual Duration:** ~20 hours (much of it related to choosing a relevant dataset).
 
 # Searching for a Dataset
 
