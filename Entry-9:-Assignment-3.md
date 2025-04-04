@@ -2,7 +2,7 @@
 
 **Actual Time:** 13 Hours (a little bit of troubleshooting for AnnotationMap to create theme networks)
 
-## Conducting the Non-thresholded Enrichment Analysis
+## Part 1: Conducting the Non-thresholded Enrichment Analysis
 
 ### Selecting a gene set annotation DB
 
@@ -41,7 +41,7 @@ For the enriched, down-regulated gene sets, I obtained the following:
 
 Luckily, these appear much more similar to the results I obtained in Assignment 2. Most of them correspond to synaptic or neurotransmitter activity at some level. 
 
-## Using Cytoscape
+## Part 2: Using Cytoscape
 
 I previously used Cytoscape for my BCB330 project. I wasn't a stranger to the program, and this part was quite easy. 
 
@@ -97,7 +97,7 @@ Generating a theme network with AutoAnnotate was surprisingly easy, and I was im
 
 The theme network actually looks quite a bit more aesthetic than the publication-ready figure. (perhaps another advantage of EnrichmentMap). All the general themes here make sense. "synthesis protein translation complex" gene sets being highly up-regulated is interesting considering literature suggesting elevated protein synthesis during early, but not late stages of Alzheimer's disease. [5] I'll mention this in greater detail in my report. 
 
-## Examining the Ferroptosis Pathway
+## Part 3: Examining the Ferroptosis Pathway
 
 I ended up pulling the ferroptosis pathway from WikiPathways [4], and annotated it based on each gene's rank (where red is up-regulated, blue is down-regulated), shown here:
 
@@ -105,9 +105,13 @@ I ended up pulling the ferroptosis pathway from WikiPathways [4], and annotated 
 
 I didn't expect the pathway to appear so complex. Just from briefly scanning it, it appears that there aren't any obvious expression trends. Blues and reds dot the landscape fairly evenly, and there are a lot of grey nodes as well. It makes sense why ferroptosis wasn't a significantly enriched gene set just from this. 
 
-Most of the pathway was not quite decipherable in terms of trends, but it was nice to see iron transport and metabolism levels on the left side here:
+At least it was nice to see iron transport and metabolism levels correspond fairly well on the left side here:
 
 <img width="291" alt="ferroptosis_pathway_left" src="https://github.com/user-attachments/assets/ecfd675a-571b-4366-9b9d-eb929c0303ad" />
+
+I've described each element more in Assignment 3, but one thing I was a little stumped by was why MAP1LC3B, MAP1LC3C, ATG5 and ATG7 (very faintly) were up-regulated, while MAP1LC3A is down regulated. All relate to autophagy, but after seeing that they were expressed differently in different tissues [6], this made a little more sense.
+
+SAT1, SAT2, and TP53 highly expressed together, which is a good sign. Perhaps heightened lipid peroxidation really is sufficient for driving heightened ferroptosis, but it is a little unclear. 
 
 ## References
 
@@ -120,3 +124,5 @@ Most of the pathway was not quite decipherable in terms of trends, but it was ni
 [4] Agrawal, Ayushi, et al. "WikiPathways 2024: next generation pathway database." Nucleic acids research 52.D1 (2024): D679-D689.
 
 [5] Ghosh, Anshua, et al. "Alzheimer’s disease-related dysregulation of mRNA translation causes key pathological features with ageing." Translational psychiatry 10.1 (2020): 192.
+
+[6] He, Hua, et al. "Post-translational modifications of three members of the human MAP1LC3 family and detection of a novel type of modification for MAP1LC3B." Journal of Biological Chemistry 278.31 (2003): 29278-29287.
