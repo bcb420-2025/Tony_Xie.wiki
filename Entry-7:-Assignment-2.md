@@ -108,4 +108,4 @@ For all differentially expressed genes:
 
 <img width="1020" alt="all_KEGG" src="https://github.com/user-attachments/assets/8baa732b-350d-4bf2-8ba2-99cb2724aefe" />
 
-The numbers don't quite add up for the differentially expressed genes... I'm not exactly sure why. Since the upregulated and downregualted sets had about 3400 matches, I feel like the complete differentially expressed gene matches should also be around 3400. Where did the 400 remaining ones go? Cause for later analysis...
+The numbers don't quite add up for the differentially expressed genes... I'm not exactly sure why. Since the upregulated and downregualted sets had about 3400 matches, I feel like the complete differentially expressed gene matches should also be around 3400. Where did the 400 remaining ones go? Cause for later analysis. I discuss most of my observations and ground them in existing literature in Assignment 2.
