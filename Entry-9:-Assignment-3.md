@@ -41,7 +41,7 @@ For the enriched, down-regulated gene sets, I obtained the following:
 
 Luckily, these appear much more similar to the results I obtained in Assignment 2. Most of them correspond to synaptic or neurotransmitter activity at some level. 
 
-# Using Cytoscape
+## Using Cytoscape
 
 I previously used Cytoscape for my BCB330 project. I wasn't a stranger to the program, and this part was quite easy. 
 
@@ -51,7 +51,7 @@ I downloaded EnrichmentMap from the Cytoscape app store. I then created a new En
 
 I kept the similarity coefficient of 0.375. I don't want too many edges between too many nodes, which would clutter everything. Initially, I actually started off with an FDR value of **0.1**, then adjusted to **0.05**, then finally to **0.01**, as follows:
 
-#### Creating an EM with an FDR of 0.1
+### Creating an EM with an FDR of 0.1
 
 I created this initial enrichment map:
 
@@ -71,7 +71,7 @@ Even with the theme layout, this is a little overwhelming. I'm not exactly sure 
 
 Although the FDR **0.05** EnrichmentMap is a little bit better, it's still a little too much for my liking.
 
-#### 
+### Creating an EM with an FDR of 0.01
 
 Given the overwhelming number of nodes, themes, and general problems that emerged for the initial EM, I've decided to cut back the FDR value to 0.01, to focus only on the most enriched subsets. Without any styling, I obtained the following graph:
 
@@ -91,15 +91,19 @@ But the blue colouring of the edges now appears a little strange. I organized th
 
 <img width="1265" alt="EM_publication_ready_with_label" src="https://github.com/user-attachments/assets/a248bdeb-b6c7-4794-968f-be8786e5a710" />
 
-Generating a theme network with AutoAnnotate was suprisingly easy, and I was impressed by the WordCloud feature. After moving around some of the labels manually so that they don't overlap, I've gotten the following:
+Generating a theme network with AutoAnnotate was surprisingly easy, and I was impressed by the WordCloud feature. After moving around some of the labels manually so that they don't overlap, I've gotten the following:
 
 <img width="981" alt="theme_network_with_labels" src="https://github.com/user-attachments/assets/73ddad81-1baf-4c53-b3b5-c9e4b4ac478a" />
 
-The theme network actually looks quite a bit more aesthetic than the publication-ready figure. (perhaps another advantage of EnrichmentMap)
+The theme network actually looks quite a bit more aesthetic than the publication-ready figure. (perhaps another advantage of EnrichmentMap). All the general themes here make sense. "synthesis protein translation complex" gene sets being highly up-regulated is interesting considering literature suggesting elevated protein synthesis during early, but not late stages of Alzheimer's disease. [5] I'll mention this in greater detail in my report. 
 
-I ended up pulling the ferroptosis pathway from WikiPathways, and annotated it based on rank, shown here:
+## Examining the Ferroptosis Pathway
+
+I ended up pulling the ferroptosis pathway from WikiPathways [4], and annotated it based on each gene's rank (where red is up-regulated, blue is down-regulated), shown here:
 
 ![Ferroptosis - Homo sapiens_revised_coloured](https://github.com/user-attachments/assets/6ab7ce55-836c-49fc-8244-a50fcb781473)
+
+I didn't expect the pathway to appear so complex. Just from briefly scanning it, it appears that there aren't any obvious expression trends. Blues and reds dot the landscape fairly evenly, and there are a lot of grey nodes as well. It makes sense why ferroptosis wasn't a significantly enriched gene set just from this. 
 
 Most of the pathway was not quite decipherable in terms of trends, but it was nice to see iron transport and metabolism levels on the left side here:
 
@@ -113,3 +117,6 @@ Most of the pathway was not quite decipherable in terms of trends, but it was ni
 
 [3] Gillespie, Marc, et al. "The reactome pathway knowledgebase 2022." Nucleic acids research 50.D1 (2022): D687-D692.
 
+[4] Agrawal, Ayushi, et al. "WikiPathways 2024: next generation pathway database." Nucleic acids research 52.D1 (2024): D679-D689.
+
+[5] Ghosh, Anshua, et al. "Alzheimer’s disease-related dysregulation of mRNA translation causes key pathological features with ageing." Translational psychiatry 10.1 (2020): 192.
