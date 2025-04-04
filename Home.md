@@ -12,6 +12,7 @@ Hey everyone! My name is Tony, and I'm a 4th year student specializing in Bioinf
 - [R Basics, modules 1-9](https://github.com/bcb420-2025/Tony_Xie/wiki/Entry-3.1:-R-Basics-%E2%80%90%E2%80%90-Modules-1%E2%80%909) following the information provided [here](https://bcb420-2025.github.io/R_basics/)
 - [R Basics, modules 10-15](https://github.com/bcb420-2025/Tony_Xie/wiki/Entry-3.2:-R-Basics-%E2%80%90%E2%80%90-Modules-10%E2%80%9015) following the information provided [here](https://bcb420-2025.github.io/R_basics/)
 - [Review Before R Basics Quiz](https://github.com/bcb420-2025/Tony_Xie/wiki/Entry-3.3:-R-Basics-%E2%80%90%E2%80%90-Quiz-Revision)
+- [Notes on Bioinformatics Basics](https://github.com/bcb420-2025/Tony_Xie/wiki/Entry-3.4:-Bioinformatics-Basics), following the guide [here](https://bcb420-2025.github.io/Bioinfo_Basics/). 
 
 ### Assignments
 
