@@ -14,6 +14,10 @@ Some preliminary notes on the direction of the assignment:
 
 ## Thoughts on the original paper and on a ferroptosis focus
 
+[Here's a link](https://www.nature.com/articles/s41419-024-07152-0) to the original paper. I've also cited it here properly:
+
+Majerníková, Naďa, et al. "The link between amyloid β and ferroptosis pathway in Alzheimer’s disease progression." Cell Death & Disease 15.10 (2024): 782.
+
 Reading it over again, here are some important things to consider:
 - Treatment strategies targeting beta amyloid and neurofibrillary tangles are generally ineffective, which is why the authors were motivated to identify alternative pathogenic mechanisms of Alzheimer's
 - Ferroptosis is iron accumulation-related and lipid peroxidase-driven
@@ -23,7 +27,7 @@ Reading it over again, here are some important things to consider:
 - differential expression of AD organoids to isogenic controls -> activation of ferroptotic pathway
 - some important ones: ferritin, ferroportin, NCAO4, GPX4, 4HNE
 
-For the actual RNAseq study on the brain organoids:
+For the part of the paper that discusses the actual RNAseq study on the brain organoids:
 - they first looked at neuronal progenitor cells differentiated from iPSCs, which showed a decrease in HMOX1 and Serotransferrin (TF), enrichment of Glutathione synthetase (GSS) and ceruloplasmin (CP). This implies that at early stages, Alzheimer's genotypes may have increased resistance to ferroptosis
 - Then, generated brain organoids by cultivating cells for 100 days (for full maturation). By day 50, plaque formation was already significant. 
 - AD organoids downregulated MAP1LC3A, ACSL6, GCH1, PRNP, while upregulated GCLC, SAT1, FTl, HMOX1, SLC39A14, TP53, STA2, among others. These are all ferroptosis-related genes.
@@ -33,6 +37,8 @@ I should focus on ferroptosis-related gene sets for my gene-set enrichment analy
 - Both KEGG and WikiPathways have gene sets for ferroptosis. Make sure to test both of them. 
 
 ## Data Analysis for Assignment 2
+
+### Sample Annotations, Model Design and Initial Mishaps
 
 As a refresher from Assignment 1, the subset of replicates I used for the analysis and their corresponding annotations were the following: 
 
@@ -51,6 +57,8 @@ First, I opted to go with the annotations grabbed with GEOQuery, obtaining the f
 <img width="427" alt="Screenshot 2025-03-10 at 4 07 44 PM" src="https://github.com/user-attachments/assets/b6a43bbc-b8d3-4592-9d0d-5ccf879f28a1" />
 
 Using this matrix, I would theoretically obtain fold changes of the isogenic control to mutant expression levels (ie. a positive fold change indicates greater expression levels in the mutant). 
+
+### Corrected Model Design, Differential Gene Expression Analysis and ORA
 
 As Professor Isserlin mentioned in lecture, I opted to use the edgeR package to estimate statistically significant differential expression levels under the understanding that models taking in account the negative binomial distribution of RNAseq were more sensitive than pure linear models. Over 5000 genes met the p-value threshold of 0.05, and over 3500 met a threshold of 0.05 adjusted via Benjamni-Hochberg correction. 
 
