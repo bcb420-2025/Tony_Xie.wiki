@@ -1,11 +1,12 @@
 **Estimated Time:** 1 hour
+
 **Actual Time:** 1 hour (yay!)
 
 ## Questions
 
 ### 1) What sort of data is it? What sort of information does it offer us?
 
-The Molecular Signatures Database (MSigDB) is a database of annotated gene sets that is commonly used for gene set enrichment analysis. The database contains annotated gene set information for both mice and humans. Note that MSigDB aggregates annotation data from a variety of sources, in addition to providing its own (when it comes to cancer, immune cell databases). MSigDB has eight human collections labelled C1-C8, which group (and annotate) genes by:
+The Molecular Signatures Database (MSigDB) is a database of annotated gene sets that is commonly used for gene set enrichment analysis. The database contains annotated gene set information for both mice and humans. Note that MSigDB aggregates annotation data from a variety of sources, in addition to providing its own (for cancer, immune cell databases). MSigDB has eight human collections labelled C1-C8, which group (and annotate) genes by:
 * their location in the human genome (C1)
 * canonical pathways and experimental signatures curated from publications -- some from Reactome (C2)
 * genes sharing cis-regulatory motifs up (most often transcription factor binding sites) (C3)
@@ -15,13 +16,17 @@ The Molecular Signatures Database (MSigDB) is a database of annotated gene sets 
 * prevalence in various immune cell states and perturbations in the immune system (C7)
 * cluster markers as determined by single-cell sequencing (C8)
 
-MSigDB also aggregates many gene sets in the above categories to create so-called "hallmark gene sets" for extremely well-defined data. 
- 
-This definitions are directly available on their website ([here](https://www.gsea-msigdb.org/gsea/msigdb)), and their 2015 issue cited here: 
+MSigDB also aggregates many gene sets in the above categories to create so-called "hallmark gene sets" for extremely well-defined data. These definitions are directly available on their website ([here](https://www.gsea-msigdb.org/gsea/msigdb)), and their 2015 issue cited here: 
 
 Liberzon, A. et al. 2016. The Molecular Signatures Database (MSigDB) hallmark gene set collection. _Cell Syst._ 1(6):417-425. doi: https://doi.org/10.1016/j.cels.2015.12.004.
 
+**Additional notes on MSigDB** -- a new perspective after completing Assignments 2 and 3:
+
+MSigDB was designed for Gene Set Enrichment Analysis. Aggregating gene sets from a wide variety of different annotation sources while providing unique, specialized ones, MSigDB offers researchers the flexibility to determine both determine broad biological trends in expression data as well as more specific ones in the context of disease, etc.
+
 ### 2) When and where was it published? Was it published?
+
+MSigDB was initially published in conjunction with the Gene Set Enrichment Analysis (GSEA) method in 2005 in Proc. Natl. Acad. Sci. MSigDB and GSEA come hand in hand, with the former providing the definitions of the gene sets on which the latter determines enrichment. The third version of MSigDB was published in 2011 in _Bioinformatics_, with increased numbers of gene sets, curation of the canonical pathways database, and improvements to the website. 
 
 Aside from the 2015 publication listed above, which detailed the release of MSigDB's hallmark gene set collection, the database has been published at least three more times, once in 2011 in _Bioinformatics_, once in 2014 as a protocol in _Methods in Molecular Biology_, vol 1150, as well as in 2023 where support for mouse data was extended. The citations to each source are below:
 
