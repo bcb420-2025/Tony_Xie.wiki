@@ -21,6 +21,7 @@ Hey everyone! My name is Tony, and I'm a 4th year student specializing in Bioinf
 
 ### Homework
 
+- [Docker - Jan 10](https://github.com/bcb420-2025/Tony_Xie/wiki/Entry-2:-New-Dockerfile-image-and-matrix-creation-practice)
 - [Annotation Source -- MSigDB](https://github.com/bcb420-2025/Tony_Xie/wiki/Entry-5:-Annotation-Source-%E2%80%90%E2%80%90-MSigDB)
 - [g:Profiler](https://github.com/bcb420-2025/Tony_Xie/wiki/Entry-6:-g:Profiler)
 - [GSEA -- Mesenchymal vs Immunoreactive](https://github.com/bcb420-2025/Tony_Xie/wiki/Entry-8:-Homework-assignment-%E2%80%90%E2%80%90-GSEA)
